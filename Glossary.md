@@ -10,7 +10,7 @@ List of commonly used words in English inherited from [bn.reactjs.org](https://g
 | **B** |
 || Browser | ব্রাউজার |
 | **C** |
-||Child Component | অভ্যন্তরীণ কম্পোনেন্ট |
+||Child Component | চাইল্ড কম্পোনেন্ট |
 ||Client | ক্লায়েন্ট |
 || Component | কম্পোনেন্ট |
 || Container | কন্টেইনার |
